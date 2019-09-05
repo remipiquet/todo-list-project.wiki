@@ -10,7 +10,8 @@ Pour effectuer un test de performance, nous avons utilisé l'outil [PageSpeed In
 ### Résultat mobile
 ![Chrome Audit todolistme.net](http://remipiquet.org/todolist/img/pageSpeedMobile.png)
 
----
-
 ### Résultat desktop
 ![Chrome Audit todolistme.net](http://remipiquet.org/todolist/img/pageSpeedDesktop.png)
+
+### Résultat de l'audit Network (console Google Chrome)
+![Chrome Network](http://remipiquet.org/todolist/img/perfChromeAudit.png)
