@@ -29,3 +29,5 @@ Nous nous baserons sur ces mesures car 58% du traffic web se fait aujourd'hui su
 - Réduction de l'utilisation de CDN et de bibliothèques : Nous pouvons utiliser par exemple du JavaScript "pur" qui nous permettra grâce au normes ES6+ de se passer de jQuery, et donc de gagner en temps de chargement.
 - Refactorisation du code permettant un passage en ES6+, de gagner des lignes de codes et donc du temps de chargement.
 - Suppression du widget "Google Plus" (ce réseau social n'existe plus)
+- Allongement de la durée de vie du cache et mise en place de cookies permettant une optimisation du chargement lors de visites répétées.
+
