@@ -47,4 +47,4 @@ Toutes les fonctionnalités additionnelles externes apportent un confort certain
 
 Nous pouvons donc ajouter des fonctionnalité, mais cela de devra pas ou peu impacter le chargement (nous pouvons prévoir par exemple un système asynchrone qui chargerai les fonctionnalités non essentielles au démarrage de l'application après le chargement primaire de cette dernière) afin de garder une expérience utilisateur et un confort d'utilisation optimal.
 
-De plus, chaque milliseconde additionnée sur tous les sites qui existe consomme une énorme quantité d’énergie. Nous avons en tant que développeur la responsabilité de concevoir des sites les plus léger qu’ils soient, afin d'optimiser au maximum les temps de chargement et de préserver l'environnement.
+Enfin, chaque ligne de code en ligne consomme de l'énergie, nous sommes donc responsables en tant que développeurs de la conception et de l'entretien de manière écologiques afin de préserver les ressources environnementales. Il est donc très important d'optimiser son code et de réfléchir à des solutions plus écologiques.
