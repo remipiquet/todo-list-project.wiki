@@ -24,6 +24,7 @@ Nous nous baserons sur ces mesures car 58% du traffic web se fait aujourd'hui su
 
 ## Pistes d'amélioration
 
+### Améliorations possibles à court terme : 
 - Les images ont une taille imposante et participent à la lenteur de chargement. Ces dernières sont au format PNG. Les formats d'image comme JPEG 2000, JPEG XR et WebP proposent souvent une meilleure compression que les formats PNG ou JPEG. Par conséquent, les téléchargements sont plus rapides et la consommation de données est réduite. Nous préconiserons donc le changement de ces formats.
 - Suppression des chargements bloquant (feuilles de style CSS, JS) en différent le chargement des éléments essentiels et non essentiels, ou en utilisant des plugins spécifiques.
 - Réduction de l'utilisation de CDN et de bibliothèques : Nous pouvons utiliser par exemple du JavaScript "pur" qui nous permettra grâce au normes ES6+ de se passer de jQuery, et donc de gagner en temps de chargement.
@@ -31,4 +32,7 @@ Nous nous baserons sur ces mesures car 58% du traffic web se fait aujourd'hui su
 - Suppression du widget "Google Plus" (ce réseau social n'existe plus)
 - Allongement de la durée de vie du cache et mise en place de cookies permettant une optimisation du chargement lors de visites répétées.
  
-<-- Ajouter les pistes à moyen/long terme (par exemple base de donnée, gérer des accès concurrents...) -->
+### Améliorations possibles à moyen/long terme : 
+- Mise en place d'une gestion des accès concurrents (connexion avec un compte).
+- Ajout d'une base de données pour gérer les TodoList.
+
