@@ -36,3 +36,15 @@ Nous nous baserons sur ces mesures car 58% du traffic web se fait aujourd'hui su
 - Mise en place d'une gestion des accès concurrents (connexion avec un compte).
 - Ajout d'une base de données pour gérer les TodoList.
 
+## Comparaison
+![pageSpeedTodoList](https://www.remipiquet.org/todolist/img/pageSpeedTodoList.png)
+Le test de notre application TodoList est meilleur que celui de notre concurrent. Il reste malgré tout améliorable en terme de gestion des ressources (chargement bloquant) et d'optimisation du code.
+Mais nous n'avons pas les mêmes fonctionnalités, ce qui par conséquent ne nous fait pas appeler toutes les bibliothèques tierces.
+
+## Conclusion
+Le site concurrent todolistme peut être optimisé avec quelques solutions simples, comme le changement de format d'images.
+Toutes les fonctionnalités additionnelles externes apportent un confort certain pour l’utilisateur mais cela se fera au détriment de la vitesse du chargement de l'application. Or, aujourd'hui nous considérons qu'un site qui aura un temps de chargement supérieur à 3 secondes sera quitté par l'utilisateur.
+
+Nous pouvons donc ajouter des fonctionnalité, mais cela de devra pas ou peu impacter le chargement (nous pouvons prévoir par exemple un système asynchrone qui chargerai les fonctionnalités non essentielles au démarrage de l'application après le chargement primaire de cette dernière) afin de garder une expérience utilisateur et un confort d'utilisation optimal.
+
+De plus, chaque milliseconde additionnée sur tous les sites qui existe consomme une énorme quantité d’énergie. Nous avons en tant que développeur la responsabilité de concevoir des sites les plus léger qu’ils soient, afin d'optimiser au maximum les temps de chargement et de préserver l'environnement.
