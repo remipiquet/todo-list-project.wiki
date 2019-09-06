@@ -30,4 +30,5 @@ Nous nous baserons sur ces mesures car 58% du traffic web se fait aujourd'hui su
 - Refactorisation du code permettant un passage en ES6+, de gagner des lignes de codes et donc du temps de chargement.
 - Suppression du widget "Google Plus" (ce réseau social n'existe plus)
 - Allongement de la durée de vie du cache et mise en place de cookies permettant une optimisation du chargement lors de visites répétées.
-
+ 
+<-- Ajouter les pistes à moyen/long terme (par exemple base de donnée, gérer des accès concurrents...) -->
