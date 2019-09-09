@@ -12,4 +12,9 @@ Grâce à cette documentation fonctionnelle, vous allez pouvoir effectuer très 
 
 ## 1 - Ajouter une todo
 Notre application se présente de la manière suivante : 
+
 ![1](https://www.remipiquet.org/todolist/img/userDoc/1.png)
+Nous pouvons apercevoir le champ de saisie dans lequel il est indiqué "What needs to be done?", puis un second champ (dans notre exemple) d'une tache ajoutée nommée "Todo 1".
+
+![1](https://www.remipiquet.org/todolist/img/userDoc/2.png)
+Pour ajouter une tache, cliquez dans le champ de saisie puis nommez votre tache (ici "Todo 2").
