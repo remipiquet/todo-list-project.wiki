@@ -12,4 +12,4 @@ Grâce à cette documentation fonctionnelle, vous allez pouvoir effectuer très 
 
 ## 1 - Ajouter une todo
 Notre application se présente de la manière suivante : 
-[1](https://www.remipiquet.org/todolist/img/userDoc/1.png)
+![1](https://www.remipiquet.org/todolist/img/userDoc/1.png)
