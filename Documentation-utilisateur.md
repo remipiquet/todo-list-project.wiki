@@ -61,9 +61,11 @@ Chaque tache possède deux états :
 ### 4.1 - Tache "Active"
 L'état premier d'une tache est par défaut "Active".
 ![1](https://www.remipiquet.org/todolist/img/userDoc/10.png)
+Vous pouvez n'afficher que les taches actives en cliquant sur l'option "Active" du footer.
 
 ### 4.2 - Tache "Completed"
 Le deuxième état ("Completed") correspond aux taches qui sont terminées.
-![1](https://www.remipiquet.org/todolist/img/userDoc/11.png)
-Ce statut est déclaré lors du clic sur le cercle à gauche du titre de la tache. Cela a pour effet de cocher ce dernier
+![1](https://www.remipiquet.org/todolist/img/userDoc/12.png)
+Ce statut est déclaré lors du clic sur le cercle à gauche du titre de la tache. Cela a pour effet de cocher ce dernier.
+Vous pouvez n'afficher que les taches terminées en cliquant sur l'option "Completed" du footer.
 
