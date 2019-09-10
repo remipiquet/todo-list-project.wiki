@@ -44,3 +44,14 @@ Store.prototype.find = function (query, callback) {
 	}));
 };
 ```
+
+***
+
+- ### Store.prototype.findAll
+Récupère toutes les données présentes dans le stockage
+```javascript
+Store.prototype.findAll = function (callback) {
+	callback = callback || function () {};
+	callback.call(this, JSON.parse(localStorage[this._dbName]).todos);
+};
+```
