@@ -97,7 +97,6 @@ Store.prototype.save = function (updateData, callback, id) {
 - ### Store.prototype.remove
 Supprime un élément de la base de données
 ```javascript
-
 Store.prototype.remove = function (id, callback) {
 	var data = JSON.parse(localStorage[this._dbName]);
 	var todos = data.todos;
@@ -114,5 +113,17 @@ Store.prototype.remove = function (id, callback) {
 	}
 	localStorage[this._dbName] = JSON.stringify(data);
 	callback.call(this, todos);
+};
+```
+
+***
+
+- ### Store.prototype.drop
+Efface et réinitialise la base de données
+```javascript
+Store.prototype.drop = function (callback) {
+	var data = {todos: []};
+	localStorage[this._dbName] = JSON.stringify(data);
+	callback.call(this, data.todos);
 };
 ```
