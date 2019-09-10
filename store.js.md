@@ -84,7 +84,7 @@ Store.prototype.save = function (updateData, callback, id) {
 		callback.call(this, todos);
 	} else {
 		// Assign an ID 
-		updateData.id = Date.now(); // Return the number of milliseconds since 1970/01/01 at 00:00
+		updateData.id = Date.now();
 		todos.push(updateData);
 		localStorage[this._dbName] = JSON.stringify(data);
 		callback.call(this, [updateData]);
