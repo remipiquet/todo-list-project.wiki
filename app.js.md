@@ -1,5 +1,6 @@
-[accueil de la documentation](https://github.com/remipiquet/todo-list-project/wiki/Documentation-technique)
+[Accueil de la documentation](https://github.com/remipiquet/todo-list-project/wiki/Documentation-technique)
 
+***
 
 Le fichier app.js correspond au fichier central de l'application.
 
