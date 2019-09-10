@@ -1,3 +1,7 @@
+[Accueil de la documentation](https://github.com/remipiquet/todo-list-project/wiki/Documentation-technique)
+
+***
+
 Le fichier helpers.js est prévue comme une aide afin de faciliter le travail des développeurs. Il contient les fonctions suivantes : 
 
 ***
