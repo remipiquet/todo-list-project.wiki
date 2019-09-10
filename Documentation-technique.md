@@ -10,7 +10,7 @@ window.qs = function (selector, scope) {
 };
 ```
 
-- ###qsa 
+- ### qsa 
 Récupère les éléments grâce au sélecteur querySelectorAll.
 ```javascript
 window.qsa = function (selector, scope) {
@@ -18,7 +18,7 @@ window.qsa = function (selector, scope) {
 };
 ```
 
-- ###$on 
+- ### $on 
 Création d'un gestionnaire d'évènements avec la méthode addEventListener.
 ```javascript
 window.$on = function (target, type, callback, useCapture) {
@@ -26,7 +26,7 @@ window.$on = function (target, type, callback, useCapture) {
 };
 ```
 
-- ###$delegate 
+- ### $delegate 
 Délègue un gestionnaire d'évènements à un parent
 ```javascript
 window.$delegate = function (target, selector, type, handler) {
@@ -43,7 +43,7 @@ window.$delegate = function (target, selector, type, handler) {
 };
 ```
 
-- ###$parent 
+- ### $parent 
 Récupère le parent d'un élément HTML
 ```javascript
 window.$parent = function (element, tagName) {
