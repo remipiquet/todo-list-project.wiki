@@ -6,7 +6,7 @@ Le fichier store.js gère le stockage au sein du système localStorage du naviga
 
 Il contient les fonctions suivantes : 
 
-- ## Store
+- ### Store
 Création d'un nouvel objet s'il n'existe pas dans le localStorage, appel de cet objet le cas échéant
 ```javascript
 function Store(name, callback) {
@@ -20,4 +20,27 @@ function Store(name, callback) {
     }
     callback.call(this, JSON.parse(localStorage[name]));
 }
+```
+
+***
+
+- ### Store.prototype.find
+Trouve un élément dans le stockage grâce à une requête
+```javascript
+Store.prototype.find = function (query, callback) {
+	if (!callback) {
+		return;
+	}
+
+	var todos = JSON.parse(localStorage[this._dbName]).todos;
+
+	callback.call(this, todos.filter(function (todo) {
+		for (var q in query) {
+			if (query[q] !== todo[q]) {
+				return false;
+			}
+		}
+		return true;
+	}));
+};
 ```
