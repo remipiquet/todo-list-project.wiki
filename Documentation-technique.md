@@ -1,8 +1,8 @@
-## 1- helpers.js
+## 1 - helpers.js
 
 Le fichier helpers.js est prévue comme une aide afin de faciliter le travail des développeurs. Il contient les fonctions suivantes : 
 
-- ###qs 
+- ### qs 
 Récupère les éléments grâce au sélecteur querySelector.
 ```javascript
 window.qs = function (selector, scope) {
