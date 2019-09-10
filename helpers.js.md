@@ -4,8 +4,6 @@
 
 Le fichier helpers.js est prévue comme une aide afin de faciliter le travail des développeurs. Il contient les fonctions suivantes : 
 
-***
-
 - ### qs 
 Récupère les éléments grâce au sélecteur querySelector.
 ```javascript
