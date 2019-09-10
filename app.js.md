@@ -8,8 +8,6 @@ Ce dernier génère l'application.
 
 Il contient les fonctions suivantes : 
 
-***
-
 - ### Todo
 Création d'une nouvelle Todo
 ```javascript
