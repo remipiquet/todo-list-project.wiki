@@ -2,7 +2,7 @@
 
 ***
 
-Le fichier store.js gère le stockage au sein du système localStorage du navigateur
+Ce fichier crée une nouvelle instance de modèle et le lie au stockage.
 
 Il contient les fonctions suivantes : 
 
