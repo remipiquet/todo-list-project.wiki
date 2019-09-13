@@ -138,9 +138,9 @@ View.prototype.render = function (viewCmd, parameter) {
 	viewCommands[viewCmd]();
 };
 ```
+
+#### -> showEntries
 Lance une des fonctions suivantes :
-#### showEntries
-    Lance une des fonctions suivantes :
 ```javascript
 showEntries: function () {
 	self.$todoList.innerHTML = self.template.show(parameter);
