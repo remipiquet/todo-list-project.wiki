@@ -6,7 +6,7 @@ Ce fichier va gérer la vue, donc l’affichage du template.
 
 Il contient les fonctions suivantes : 
 
-- ### -	View 
+- ### View 
 Définit le template à utiliser et prépare les éléments du DOM à cibler.
 ```javascript
 function View(template) {
@@ -27,7 +27,7 @@ function View(template) {
 
 ***
 
-- ### -	View.prototype._removeItem 
+- ### View.prototype._removeItem 
 Suppression d’un item.
 ```javascript
 View.prototype._removeItem = function (id) {
@@ -41,7 +41,7 @@ View.prototype._removeItem = function (id) {
 
 ***
 
-- ### -	View.prototype._clearCompletedButton  
+- ### View.prototype._clearCompletedButton  
 Affiche ou cache le bouton « Clear completed »
 ```javascript
 View.prototype._clearCompletedButton = function (completedCount, visible) {
@@ -52,7 +52,7 @@ View.prototype._clearCompletedButton = function (completedCount, visible) {
 
 ***
 
-- ### -	View.prototype._setFilter  
+- ### View.prototype._setFilter  
 Sélectionne le bouton de filtre activé.
 ```javascript
 View.prototype._setFilter = function (currentPage) {
@@ -63,7 +63,7 @@ View.prototype._setFilter = function (currentPage) {
 
 ***
 
-- ### -	View.prototype._elementComplete  
+- ### View.prototype._elementComplete  
 Gère si une tache est terminée ou non.
 ```javascript
 View.prototype._elementComplete = function (id, completed) {
@@ -82,7 +82,7 @@ View.prototype._elementComplete = function (id, completed) {
 
 ***
 
-- ### -	View.prototype._editItem 
+- ### View.prototype._editItem 
 Gère l’édition d’une tache.
 ```javascript
 View.prototype._editItem = function (id, title) {
@@ -105,7 +105,7 @@ View.prototype._editItem = function (id, title) {
 
 ***
 
-- ### -	View.prototype._editItemDone
+- ### View.prototype._editItemDone
 Remet en place la vue d'une tâche lorsqu'elle est terminée.
 ```javascript
 View.prototype._editItemDone = function (id, title) {
@@ -128,7 +128,7 @@ View.prototype._editItemDone = function (id, title) {
 
 ***
 
-- ### -	View.prototype.render
+- ### View.prototype.render
 ```javascript
 View.prototype.render = function (viewCmd, parameter) {
 	var self = this;
@@ -216,5 +216,108 @@ editItemDone: function () {
 	self._editItemDone(parameter.id, parameter.title);
 }
 ```
+
 ***
 
+- ### View.prototype._itemId
+Récupère l’id d’une tache.
+```javascript
+View.prototype._itemId = function (element) {
+	var li = $parent(element, 'li');
+	return parseInt(li.dataset.id, 10);
+};
+```
+
+***
+
+- ### View.prototype._bindItemEditDone
+EventListener sur la validation d’une tache.
+```javascript
+View.prototype._bindItemEditDone = function (handler) {
+	var self = this;
+	$delegate(self.$todoList, 'li .edit', 'blur', function () {
+		if (!this.dataset.iscanceled) {
+			handler({
+				id: self._itemId(this),
+				title: this.value
+			});
+		}
+	});
+
+	$delegate(self.$todoList, 'li .edit', 'keypress', function (event) {
+		if (event.keyCode === self.ENTER_KEY) {
+			// Remove the cursor from the input when you hit enter just like if it
+			// were a real form
+			this.blur();
+		}
+	});
+};
+```
+
+***
+
+
+- ### View.prototype._bindItemEditCancel
+EventListener sur l’annulation de la modification d’une tache.
+```javascript
+View.prototype._bindItemEditCancel = function (handler) {
+	var self = this;
+	$delegate(self.$todoList, 'li .edit', 'keyup', function (event) {
+		if (event.keyCode === self.ESCAPE_KEY) {
+			this.dataset.iscanceled = true;
+			this.blur();
+
+			handler({id: self._itemId(this)});
+		}
+	});
+};
+```
+
+***
+
+- ### View.prototype.bind
+Lien entre les éléments du controller et de la vue.
+```javascript
+View.prototype.bind = function (event, handler) {
+	var self = this;
+	if (event === 'newTodo') {
+		$on(self.$newTodo, 'change', function () {
+			handler(self.$newTodo.value);
+		});
+
+	} else if (event === 'removeCompleted') {
+		$on(self.$clearCompleted, 'click', function () {
+			handler();
+		});
+
+	} else if (event === 'toggleAll') {
+		$on(self.$toggleAll, 'click', function () {
+			handler({completed: this.checked});
+		});
+
+	} else if (event === 'itemEdit') {
+		$delegate(self.$todoList, 'li label', 'dblclick', function () {
+			handler({id: self._itemId(this)});
+		});
+
+	} else if (event === 'itemRemove') {
+		$delegate(self.$todoList, '.destroy', 'click', function () {
+			handler({id: self._itemId(this)});
+		});
+
+	} else if (event === 'itemToggle') {
+		$delegate(self.$todoList, '.toggle', 'click', function () {
+			handler({
+				id: self._itemId(this),
+				completed: this.checked
+			});
+		});
+
+	} else if (event === 'itemEditDone') {
+		self._bindItemEditDone(handler);
+
+	} else if (event === 'itemEditCancel') {
+		self._bindItemEditCancel(handler);
+	}
+};
+```
