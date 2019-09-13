@@ -139,7 +139,7 @@ View.prototype.render = function (viewCmd, parameter) {
 };
 ```
 Lance une des fonctions suivantes :
-: showEntries
+#### showEntries
     Lance une des fonctions suivantes :
 ```javascript
 showEntries: function () {
