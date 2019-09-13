@@ -140,11 +140,81 @@ View.prototype.render = function (viewCmd, parameter) {
 ```
 
 #### -> showEntries
-Lance une des fonctions suivantes :
+Affiche les taches
 ```javascript
 showEntries: function () {
 	self.$todoList.innerHTML = self.template.show(parameter);
 },
 ```
-
+#### -> removeItem 
+Supprime une tache
+```javascript
+removeItem: function () {
+	self._removeItem(parameter);
+},
+```
+#### -> updateElementCount 
+Met à jour le nombre de taches
+```javascript
+updateElementCount: function () {
+	self.$todoItemCounter.innerHTML = self.template.itemCounter(parameter);
+},
+```
+#### -> clearCompletedButton
+Gère le bouton Clear completed
+```javascript
+clearCompletedButton: function () {
+	self._clearCompletedButton(parameter.completed, parameter.visible);
+},
+```
+#### -> contentBlockVisibility
+Affiche ou non le footer de l’application.
+```javascript
+contentBlockVisibility: function () {
+	self.$main.style.display = self.$footer.style.display = parameter.visible ? 'block' : 'none';
+},
+```
+#### -> toggleAll   
+Vérification des éléments.
+```javascript
+toggleAll: function () {
+	self.$toggleAll.checked = parameter.checked;
+},
+```
+#### -> setFilter
+Gère l’affichage des filtres.
+```javascript
+setFilter: function () {
+	self._setFilter(parameter);
+},
+```
+#### -> clearNewTodo
+Vide la valeur de l’input qui gère la valeur de la tache.
+```javascript
+clearNewTodo: function () {
+	self.$newTodo.value = '';
+},
+```
+#### -> elementComplete
+Gère une tache terminée.
+```javascript
+elementComplete: function () {
+	self._elementComplete(parameter.id, parameter.completed);
+},
+```
+#### -> editItem
+Gère l’affichage d’une tache en cours de modification.
+```javascript
+editItem: function () {
+	self._editItem(parameter.id, parameter.title);
+},
+```
+#### -> editItemDone
+Gère l’affichage d’une tache dont la modification est terminée.
+```javascript
+editItemDone: function () {
+	self._editItemDone(parameter.id, parameter.title);
+}
+```
 ***
+
