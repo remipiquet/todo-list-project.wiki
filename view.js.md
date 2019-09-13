@@ -138,6 +138,7 @@ View.prototype.render = function (viewCmd, parameter) {
 	viewCommands[viewCmd]();
 };
 ```
+Lance une des commandes suivantes : 
 
 #### -> showEntries
 Affiche les taches
