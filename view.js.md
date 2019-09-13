@@ -133,12 +133,12 @@ View.prototype._editItemDone = function (id, title) {
 View.prototype.render = function (viewCmd, parameter) {
 	var self = this;
 	var viewCommands = {
-                // Type command here
+                // Type function here
 	};
 	viewCommands[viewCmd]();
 };
 ```
-Lance une des commandes suivantes : 
+Lance une des fonctions suivantes : 
 
 #### -> showEntries
 Affiche les taches
